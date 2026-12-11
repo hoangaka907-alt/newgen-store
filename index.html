@@ -1,0 +1,1004 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#05070b">
+  <meta name="description" content="NEWGEN STORE — Không gian trưng bày và tư vấn laptop công nghệ thế hệ mới: Siêu cấu hình, Gaming, Ultrabook văn phòng, Đồ họa & Lập trình. Giao diện demo chuẩn portfolio.">
+  <title>NEWGEN STORE — Laptop Công Nghệ Thế Hệ Mới</title>
+
+  <!-- Favicon SVG nội tuyến cho tab trình duyệt -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2305070b'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%2300ff88' stroke-opacity='0.5' stroke-width='2'/%3E%3Cpolygon points='35 12 17 36 31 36 28 52 47 27 33 27 35 12' fill='%2300ff88'/%3E%3C/svg%3E">
+
+  <!-- Thẻ Open Graph & Twitter Card để chia sẻ link qua Zalo / Facebook hiển thị đẹp
+       Lưu ý: Khi đưa website lên tên miền thật, hãy đổi og:image thành đường dẫn đầy đủ https://ten-mien-cua-ban/assets/images/hero-laptop.jpg -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="vi_VN">
+  <meta property="og:site_name" content="NEWGEN STORE">
+  <meta property="og:title" content="NEWGEN STORE — Laptop Công Nghệ Thế Hệ Mới">
+  <meta property="og:description" content="Không gian trưng bày và tư vấn laptop Gaming, Ultrabook, Đồ họa & Siêu cấu hình tương lai. Phong cách Cyberpunk tối giản, tối ưu đa thiết bị.">
+  <meta property="og:image" content="./assets/images/hero-laptop.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NEWGEN STORE — Laptop Công Nghệ Thế Hệ Mới">
+  <meta name="twitter:description" content="Showroom laptop công nghệ cao phong cách Cyberpunk tối giản — Portfolio Demo.">
+  <meta name="twitter:image" content="./assets/images/hero-laptop.jpg">
+
+  <!-- Tối ưu tải Google Fonts hỗ trợ đầy đủ tiếng Việt -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS chính của hệ thống thiết kế NEWGEN STORE -->
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- =======================================================================
+       1. HEADER & ĐIỀU HƯỚNG CỐ ĐỊNH
+       ======================================================================= -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#hero" class="brand-logo" aria-label="Trang chủ NEWGEN STORE">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          </svg>
+        </span>
+        <span class="brand-text">NEWGEN <span>STORE</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Điều hướng chính">
+        <a href="#hero" class="nav-link is-active">Trang chủ</a>
+        <a href="#about" class="nav-link">Giới thiệu</a>
+        <a href="#products" class="nav-link">Sản phẩm</a>
+        <a href="#gallery" class="nav-link">Thư viện</a>
+        <a href="#contact" class="nav-link">Địa chỉ</a>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Link Zalo mẫu: Thay bằng số Zalo thật của cửa hàng -->
+        <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Tư vấn Zalo
+        </a>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer (Sẽ kích hoạt đóng/mở mượt bằng JS ở Giai đoạn 3) -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-backdrop" id="mobile-drawer-backdrop"></div>
+    <aside class="mobile-drawer-panel" aria-label="Menu di động">
+      <div class="mobile-drawer-head">
+        <span class="brand-logo">
+          <span class="brand-text">NEWGEN <span>STORE</span></span>
+        </span>
+        <button type="button" class="menu-toggle" id="menu-close" aria-label="Đóng menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <nav class="mobile-nav-list">
+        <a href="#hero" class="mobile-nav-link">Trang chủ</a>
+        <a href="#about" class="mobile-nav-link">Giới thiệu</a>
+        <a href="#products" class="mobile-nav-link">Menu sản phẩm</a>
+        <a href="#gallery" class="mobile-nav-link">Thư viện ảnh</a>
+        <a href="#contact" class="mobile-nav-link">Địa chỉ &amp; Bản đồ</a>
+      </nav>
+
+      <div class="mobile-drawer-footer">
+        <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+          Nhắn Zalo tư vấn ngay
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <main>
+    <!-- =====================================================================
+         2. HERO SECTION — TRANG CHỦ VỚI HÌNH ẢNH NỔI BẬT
+         ===================================================================== -->
+    <section class="hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="hero-pill">
+            <span class="hero-pill-dot" aria-hidden="true"></span>
+            CYBER HARDWARE // NEXT-GEN SHOWROOM 2026
+          </div>
+
+          <h1 class="hero-title">
+            Chuẩn Mực Laptop <span class="text-neon">Thế Hệ Mới</span> Cho Hiệu Suất Đỉnh Cao
+          </h1>
+
+          <p class="hero-desc">
+            NEWGEN STORE tuyển chọn các dòng laptop Gaming, Ultrabook mỏng nhẹ và máy trạm đồ họa — tối ưu hiệu năng thực tế, kiểm định kỹ thuật 18 bước minh bạch và đồng hành kỹ thuật trọn đời.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">
+              Khám phá danh mục máy
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Tư vấn cấu hình qua Zalo
+            </a>
+          </div>
+
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value">18<span>+</span></div>
+              <div class="hero-stat-label">Bước test phần cứng trước giao máy</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">12 <span>Tháng</span></div>
+              <div class="hero-stat-label">Bảo hành chuẩn showroom (mẫu)</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">100<span>%</span></div>
+              <div class="hero-stat-label">Tư vấn đúng nhu cầu công việc</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <div class="hero-image-wrap">
+              <img
+                src="./assets/images/hero-laptop.jpg"
+                alt="Laptop flagship hiệu năng cao tại showroom NEWGEN STORE"
+                width="1280"
+                height="800"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </div>
+
+            <div class="hero-float-card hero-float-card--top">
+              <div class="hero-float-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                  <rect x="9" y="9" width="6" height="6"></rect>
+                  <line x1="9" y1="1" x2="9" y2="4"></line>
+                  <line x1="15" y1="1" x2="15" y2="4"></line>
+                  <line x1="9" y1="20" x2="9" y2="23"></line>
+                  <line x1="15" y1="20" x2="15" y2="23"></line>
+                </svg>
+              </div>
+              <div>
+                <div class="hero-float-label">Kiến trúc AI / RTX</div>
+                <div class="hero-float-value">Hiệu năng ổn định dài lâu</div>
+              </div>
+            </div>
+
+            <div class="hero-float-card hero-float-card--bottom">
+              <div class="hero-float-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              </div>
+              <div>
+                <div class="hero-float-label">Cam kết kỹ thuật</div>
+                <div class="hero-float-value">Minh bạch linh kiện &amp; nguồn gốc</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         2B. CYBERPUNK COMMAND DECK — Ô CHUYỂN HƯỚNG NHANH
+         ===================================================================== -->
+    <section class="cyber-deck-section" aria-label="Chuyển hướng nhanh theo nhu cầu">
+      <div class="container">
+        <div class="cyber-deck">
+          <a href="#products" class="cyber-tile cyber-tile--hot reveal" data-filter-link="beast">
+            <div class="cyber-tile-head">
+              <span class="cyber-tile-code">01 // EXTREME</span>
+              <span class="cyber-tile-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <div class="cyber-tile-title">Siêu cấu hình RTX 4090</div>
+              <p class="cyber-tile-desc">Quái thú bọc giáp, tản nhiệt nước &amp; 64GB RAM cho tác vụ cực hạn.</p>
+            </div>
+          </a>
+
+          <a href="#products" class="cyber-tile reveal" data-filter-link="gaming">
+            <div class="cyber-tile-head">
+              <span class="cyber-tile-code">02 // ESPORTS</span>
+              <span class="cyber-tile-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <div class="cyber-tile-title">Gaming 165Hz – 240Hz</div>
+              <p class="cyber-tile-desc">Chiến game AAA &amp; FPS mượt mà với MUX Switch và tản buồng hơi.</p>
+            </div>
+          </a>
+
+          <a href="#products" class="cyber-tile reveal" data-filter-link="creator">
+            <div class="cyber-tile-head">
+              <span class="cyber-tile-code">03 // STUDIO &amp; DEV</span>
+              <span class="cyber-tile-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <div class="cyber-tile-title">Đồ họa &amp; Lập trình</div>
+              <p class="cyber-tile-desc">Màn OLED chuẩn màu Delta E &lt; 1.5, 32GB RAM chạy Docker &amp; 3D.</p>
+            </div>
+          </a>
+
+          <a href="#gallery" class="cyber-tile reveal">
+            <div class="cyber-tile-head">
+              <span class="cyber-tile-code">04 // TECH LAB</span>
+              <span class="cyber-tile-arrow" aria-hidden="true">↗</span>
+            </div>
+            <div>
+              <div class="cyber-tile-title">Không gian Showroom</div>
+              <p class="cyber-tile-desc">Xem khu vực trải nghiệm thực tế &amp; bàn kiểm định phần cứng 18 bước.</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         3. GIỚI THIỆU VỀ QUÁN — BENTO GRID ĐỘC ĐÁO
+         ===================================================================== -->
+    <section class="section section--alt" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Về NEWGEN STORE</div>
+          <h2 class="section-title">Không gian công nghệ tối giản, <span class="text-neon">tư vấn từ góc độ kỹ thuật</span></h2>
+          <p class="section-subtitle">
+            Thay vì chạy theo thông số quảng cáo, chúng tôi giúp bạn chọn đúng chiếc laptop cân bằng giữa hiệu năng, tản nhiệt, độ bền khung máy và ngân sách thực tế.
+          </p>
+        </div>
+
+        <div class="bento-grid">
+          <!-- Khối Bento 1: Câu chuyện thương hiệu (7 cột) -->
+          <article class="card bento-card bento-card--story reveal">
+            <div>
+              <div class="bento-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path>
+                  <path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path>
+                </svg>
+              </div>
+              <h3 class="bento-title" style="margin-top: 20px;">Triết lý tuyển chọn máy tại NEWGEN</h3>
+              <p class="bento-text">
+                Mỗi mẫu laptop trưng bày đều được đội ngũ kỹ thuật đánh giá trực tiếp về khả năng duy trì xung nhịp khi tải nặng, chất lượng tấm nền màn hình (sRGB/DCI-P3) và khả năng nâng cấp RAM/SSD về sau. Khách hàng có thể trải nghiệm thực tế ngay tại quầy trước khi quyết định.
+              </p>
+            </div>
+            <div class="bento-metric-row">
+              <span class="badge badge-neon">Trải nghiệm thực tế</span>
+              <span class="badge">Không ép cấu hình thừa</span>
+              <span class="badge">Minh bạch tình trạng máy</span>
+            </div>
+          </article>
+
+          <!-- Khối Bento 2: Quy trình kiểm định 18 bước (5 cột) -->
+          <article class="card bento-card bento-card--check reveal">
+            <div>
+              <div class="bento-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 11 12 14 22 4"></polyline>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+              </div>
+              <h3 class="bento-title" style="margin-top: 20px;">Quy chuẩn kiểm định 18 bước</h3>
+              <ul class="check-list">
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Stress-test CPU/GPU &amp; đo nhiệt độ tản nhiệt thực tế
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Kiểm tra điểm chết màn hình, hở sáng &amp; độ chuẩn màu
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Đo sức khỏe SSD NVMe, chu kỳ pin &amp; cổng kết nối
+                </li>
+                <li>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                  Cài đặt hệ điều hành sạch, tối ưu driver trước khi giao
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Khối Bento 3: Giá trị cốt lõi 1 (4 cột) -->
+          <article class="card bento-card bento-card--feature reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+            </div>
+            <div>
+              <h3 class="bento-title">Bảo dưỡng định kỳ</h3>
+              <p class="bento-text">Hỗ trợ vệ sinh tản nhiệt, tra keo cao cấp định kỳ giúp máy luôn mát và êm trong suốt quá trình sử dụng.</p>
+            </div>
+          </article>
+
+          <!-- Khối Bento 4: Giá trị cốt lõi 2 (4 cột) -->
+          <article class="card bento-card bento-card--feature reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="bento-title">Tư vấn nhanh qua Zalo</h3>
+              <p class="bento-text">Gửi nhu cầu học tập, lập trình hay dựng phim — đội ngũ kỹ thuật đề xuất đúng 2–3 mẫu tối ưu nhất.</p>
+            </div>
+          </article>
+
+          <!-- Khối Bento 5: Giá trị cốt lõi 3 (4 cột) -->
+          <article class="card bento-card bento-card--feature reveal">
+            <div class="bento-icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div>
+              <h3 class="bento-title">Hỗ trợ nâng cấp linh hoạt</h3>
+              <p class="bento-text">Tư vấn nâng cấp RAM DDR5 và SSD NVMe tốc độ cao ngay tại quầy với chi phí minh bạch.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         4. MENU SẢN PHẨM & GIÁ (DỮ LIỆU DEMO — KHÔNG LẶP ẢNH)
+         ===================================================================== -->
+    <section class="section" id="products">
+      <div class="container">
+        <div class="products-toolbar reveal">
+          <div class="section-header">
+            <div class="section-eyebrow">Danh mục demo</div>
+            <h2 class="section-title">Menu Laptop &amp; <span class="text-neon">Bảng Giá Minh Họa</span></h2>
+            <p class="section-subtitle">
+              Thông số kỹ thuật chuẩn và mức giá VNĐ mang tính minh họa cho giao diện showroom.
+            </p>
+          </div>
+
+          <div class="products-filter-wrap">
+            <div class="filter-bar" id="filter-bar" role="tablist" aria-label="Lọc theo phân khúc laptop">
+              <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Tất cả</button>
+              <button type="button" class="filter-btn" data-filter="beast" role="tab" aria-selected="false">Siêu cấu hình</button>
+              <button type="button" class="filter-btn" data-filter="gaming" role="tab" aria-selected="false">Gaming</button>
+              <button type="button" class="filter-btn" data-filter="office" role="tab" aria-selected="false">Văn phòng</button>
+              <button type="button" class="filter-btn" data-filter="creator" role="tab" aria-selected="false">Đồ họa &amp; Dev</button>
+            </div>
+            <span class="badge catalog-count" id="catalog-count">16 mẫu demo</span>
+          </div>
+        </div>
+
+        <!-- Thanh tìm kiếm, lọc cấu hình & lọc giá tiền Cyberpunk -->
+        <div class="search-filter-panel reveal" aria-label="Tìm kiếm và lọc cấu hình, mức giá laptop">
+          <div class="search-input-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input
+              type="text"
+              id="search-input"
+              class="cyber-input"
+              placeholder="Tìm tên máy, CPU, RTX 9090, Hologram, Nitơ..."
+              aria-label="Tìm kiếm laptop theo tên hoặc thông số"
+            >
+            <button type="button" id="search-clear" class="search-clear-btn" aria-label="Xóa từ khóa tìm kiếm">✕</button>
+          </div>
+
+          <select id="spec-filter" class="cyber-select" aria-label="Lọc theo cấu hình">
+            <option value="all">Cấu hình: Tất cả</option>
+            <option value="ram-32">RAM từ 32GB trở lên</option>
+            <option value="ram-64">RAM khủng 64GB – 128GB</option>
+            <option value="gpu-rtx">Card rời RTX / Quantum</option>
+            <option value="screen-pro">Màn OLED / Micro-LED / Hologram</option>
+            <option value="ssd-2tb">SSD lớn từ 2TB – 8TB</option>
+          </select>
+
+          <select id="price-filter" class="cyber-select" aria-label="Lọc theo mức giá">
+            <option value="all">Mức giá: Tất cả</option>
+            <option value="under-25">Dưới 25 triệu</option>
+            <option value="25-50">Từ 25 – 50 triệu</option>
+            <option value="50-100">Từ 50 – 100 triệu</option>
+            <option value="over-100">Trên 100 triệu (Tương lai)</option>
+          </select>
+
+          <select id="sort-filter" class="cyber-select" aria-label="Sắp xếp theo giá">
+            <option value="default">Sắp xếp: Mặc định</option>
+            <option value="price-asc">Giá: Thấp → Cao</option>
+            <option value="price-desc">Giá: Cao → Thấp</option>
+          </select>
+
+          <button type="button" id="reset-filters" class="btn btn-ghost btn-reset-filter">Đặt lại</button>
+        </div>
+
+        <!-- Ở Giai đoạn 2: Hiển thị 3 mẫu flagship đại diện với 3 ảnh riêng biệt hoàn toàn.
+             Ở Giai đoạn 3: Sẽ kết nối js/products.js để nạp và lọc danh sách 8–12 mẫu demo. -->
+        <div class="product-grid" id="product-grid">
+          <!-- Sản phẩm 1: Gaming -->
+          <article class="card product-card reveal" data-category="gaming">
+            <div class="product-media">
+              <img
+                src="./assets/images/laptop-gaming-1.jpg"
+                alt="NEWGEN Stealth G16 — Laptop Gaming hiệu năng cao"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="product-badges">
+                <span class="badge badge-neon">Gaming</span>
+                <span class="badge">Mẫu demo</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">NEWGEN Stealth G16</h3>
+                <p class="product-tagline">Chiến game AAA mượt mà, tản nhiệt buồng hơi tối ưu.</p>
+              </div>
+              <div class="product-specs">
+                <span class="spec-chip">Core Ultra 7</span>
+                <span class="spec-chip">RTX 4060 8GB</span>
+                <span class="spec-chip">16GB DDR5</span>
+                <span class="spec-chip">1TB NVMe</span>
+              </div>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price-label">Giá tham khảo</span>
+                  <span class="product-price">29.900.000 ₫</span>
+                </div>
+                <div class="product-actions">
+                  <button type="button" class="btn btn-ghost btn-sm">Chi tiết</button>
+                  <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Zalo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sản phẩm 2: Văn phòng mỏng nhẹ -->
+          <article class="card product-card reveal" data-category="office">
+            <div class="product-media">
+              <img
+                src="./assets/images/laptop-ultrabook-1.jpg"
+                alt="NEWGEN Air Carbon 14 — Ultrabook văn phòng siêu mỏng"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="product-badges">
+                <span class="badge badge-neon">Văn phòng</span>
+                <span class="badge">Mẫu demo</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">NEWGEN Air Carbon 14</h3>
+                <p class="product-tagline">Vỏ nhôm nguyên khối 1.15kg, pin bền cả ngày làm việc.</p>
+              </div>
+              <div class="product-specs">
+                <span class="spec-chip">Core Ultra 5</span>
+                <span class="spec-chip">14" 2.8K OLED</span>
+                <span class="spec-chip">16GB LPDDR5X</span>
+                <span class="spec-chip">512GB NVMe</span>
+              </div>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price-label">Giá tham khảo</span>
+                  <span class="product-price">21.500.000 ₫</span>
+                </div>
+                <div class="product-actions">
+                  <button type="button" class="btn btn-ghost btn-sm">Chi tiết</button>
+                  <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Zalo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Sản phẩm 3: Đồ họa & Lập trình -->
+          <article class="card product-card reveal" data-category="creator">
+            <div class="product-media">
+              <img
+                src="./assets/images/laptop-ultrabook-2.jpg"
+                alt="NEWGEN Pro Studio 15 — Laptop Đồ họa và Lập trình"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              >
+              <div class="product-badges">
+                <span class="badge badge-neon">Đồ họa &amp; Dev</span>
+                <span class="badge">Mẫu demo</span>
+              </div>
+            </div>
+            <div class="product-body">
+              <div>
+                <h3 class="product-title">NEWGEN Pro Studio 15</h3>
+                <p class="product-tagline">Màn hình chuẩn màu 100% DCI-P3, tối ưu code và dựng phim.</p>
+              </div>
+              <div class="product-specs">
+                <span class="spec-chip">Ryzen 9 AI</span>
+                <span class="spec-chip">15.6" 120Hz</span>
+                <span class="spec-chip">32GB RAM</span>
+                <span class="spec-chip">1TB Gen4</span>
+              </div>
+              <div class="product-footer">
+                <div>
+                  <span class="product-price-label">Giá tham khảo</span>
+                  <span class="product-price">26.800.000 ₫</span>
+                </div>
+                <div class="product-actions">
+                  <button type="button" class="btn btn-ghost btn-sm">Chi tiết</button>
+                  <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Zalo</a>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="demo-catalog-note reveal">
+          <span>
+            <strong class="text-neon">Ghi chú dữ liệu demo:</strong> Đang hiển thị 16 mẫu laptop minh họa (bao gồm 4 siêu phẩm công nghệ tương lai). Bạn có thể tìm kiếm theo cấu hình, lọc mức giá hoặc bấm <strong>Chi tiết</strong> trên từng máy.
+          </span>
+          <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">
+            Nhận báo giá theo nhu cầu
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. THƯ VIỆN HÌNH ẢNH SHOWROOM
+         ===================================================================== -->
+    <section class="section section--alt" id="gallery">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Không gian trải nghiệm</div>
+          <h2 class="section-title">Thư viện <span class="text-neon">Showroom &amp; Tech Lab</span></h2>
+          <p class="section-subtitle">
+            Thiết kế không gian trưng bày tối giản giúp khách hàng tập trung hoàn toàn vào trải nghiệm bàn phím, màn hình và độ hoàn thiện của từng chiếc máy.
+          </p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-item reveal" data-gallery-index="0" role="button" tabindex="0" aria-label="Phóng to ảnh: Khu vực trưng bày chính tại showroom NEWGEN STORE">
+            <img
+              src="./assets/images/gallery-showroom.jpg"
+              alt="Khu vực trưng bày chính tại showroom NEWGEN STORE"
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-overlay">
+              <span class="gallery-tag">01 // Showroom</span>
+              <span class="gallery-caption">Khu vực trưng bày flagship nền tối tối giản</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-gallery-index="1" role="button" tabindex="0" aria-label="Phóng to ảnh: Quầy trải nghiệm bàn phím, màn hình và hiệu năng">
+            <img
+              src="./assets/images/gallery-experience.jpg"
+              alt="Bàn trải nghiệm trực tiếp các dòng laptop tại NEWGEN STORE"
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-overlay">
+              <span class="gallery-tag">02 // Hands-on</span>
+              <span class="gallery-caption">Quầy trải nghiệm bàn phím, màn hình &amp; hiệu năng</span>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item reveal" data-gallery-index="2" role="button" tabindex="0" aria-label="Phóng to ảnh: Khu vực kiểm định phần cứng và vệ sinh định kỳ">
+            <img
+              src="./assets/images/gallery-techlab.jpg"
+              alt="Bàn kiểm định kỹ thuật và bảo dưỡng laptop NEWGEN STORE"
+              width="1280"
+              height="720"
+              loading="lazy"
+              decoding="async"
+            >
+            <figcaption class="gallery-overlay">
+              <span class="gallery-tag">03 // Tech Lab</span>
+              <span class="gallery-caption">Khu vực kiểm định phần cứng &amp; vệ sinh định kỳ</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         6. KHÁCH HÀNG NÓI GÌ (DỮ LIỆU DEMO)
+         ===================================================================== -->
+    <section class="section" id="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Đánh giá thực tế (Demo)</div>
+          <h2 class="section-title">Khách hàng nói gì về <span class="text-neon">NEWGEN STORE</span></h2>
+          <p class="section-subtitle">
+            Các phản hồi minh họa thể hiện trải nghiệm tư vấn kỹ thuật, kiểm định phần cứng và hậu mãi tại cửa hàng.
+          </p>
+        </div>
+
+        <div class="testimonial-grid">
+          <article class="card testimonial-card reveal">
+            <div>
+              <div class="testimonial-stars" aria-label="Đánh giá 5 trên 5 sao">★★★★★</div>
+              <p class="testimonial-quote">
+                “Mình cần máy chạy Docker và build dự án lớn nên được kỹ thuật tư vấn rất đúng trọng tâm, không bị vẽ cấu hình thừa. Ngồi test nhiệt độ ngay tại quầy xong là chốt luôn.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-person">
+                <div class="testimonial-avatar" aria-hidden="true">MK</div>
+                <div>
+                  <div class="testimonial-name">Minh Khôi (Demo)</div>
+                  <div class="testimonial-role">Full-stack Developer</div>
+                </div>
+              </div>
+              <span class="badge">Mẫu</span>
+            </div>
+          </article>
+
+          <article class="card testimonial-card reveal">
+            <div>
+              <div class="testimonial-stars" aria-label="Đánh giá 5 trên 5 sao">★★★★★</div>
+              <p class="testimonial-quote">
+                “Ấn tượng nhất là bảng kiểm định 18 bước rõ ràng và màn hình OLED được đo chuẩn màu trước khi giao. Mình mang về làm Figma và dựng video 4K màu lên rất chuẩn.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-person">
+                <div class="testimonial-avatar" aria-hidden="true">TA</div>
+                <div>
+                  <div class="testimonial-name">Thảo Anh (Demo)</div>
+                  <div class="testimonial-role">UI/UX &amp; Motion Designer</div>
+                </div>
+              </div>
+              <span class="badge">Mẫu</span>
+            </div>
+          </article>
+
+          <article class="card testimonial-card reveal">
+            <div>
+              <div class="testimonial-stars" aria-label="Đánh giá 5 trên 5 sao">★★★★★</div>
+              <p class="testimonial-quote">
+                “Nhắn Zalo hỏi trước là có kỹ thuật gửi ngay 2–3 lựa chọn sát ngân sách. Tới showroom mở hộp, nâng cấp thêm thanh RAM ngay tại chỗ rất nhanh gọn.”
+              </p>
+            </div>
+            <div class="testimonial-author">
+              <div class="testimonial-person">
+                <div class="testimonial-avatar" aria-hidden="true">HD</div>
+                <div>
+                  <div class="testimonial-name">Hoàng Dũng (Demo)</div>
+                  <div class="testimonial-role">Gamer &amp; Kiến trúc sư 3D</div>
+                </div>
+              </div>
+              <span class="badge">Mẫu</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. CÂU HỎI THƯỜNG GẶP (FAQ ACCORDION)
+         ===================================================================== -->
+    <section class="section section--alt" id="faq">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <div class="section-eyebrow">Giải đáp nhanh</div>
+          <h2 class="section-title">Câu hỏi <span class="text-neon">thường gặp</span></h2>
+          <p class="section-subtitle">
+            Tổng hợp những thắc mắc phổ biến khi chọn mua và kiểm tra laptop tại showroom (nội dung mẫu tham khảo).
+          </p>
+        </div>
+
+        <div class="faq-list" id="faq-list">
+          <article class="faq-item is-open reveal">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>1. Chính sách bảo hành và đổi trả tại showroom như thế nào? (Mẫu)</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer">
+                Các dòng máy demo đều đi kèm chính sách bảo hành chuẩn showroom từ 12–24 tháng, hỗ trợ kiểm tra lỗi phần cứng 1 đổi 1 trong giai đoạn đầu sử dụng theo quy định cửa hàng.
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>2. Khách hàng có được test hiệu năng và màn hình trực tiếp trước khi mua không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer">
+                Hoàn toàn được. Tại quầy trải nghiệm, kỹ thuật viên sẽ chạy cùng bạn các bài stress-test CPU/GPU, kiểm tra điểm chết màn hình, đo sức khỏe SSD và test cổng kết nối trước khi bàn giao.
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>3. Cửa hàng có hỗ trợ nâng cấp RAM, SSD và cài đặt phần mềm cơ bản không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer">
+                Có. Bạn có thể yêu cầu nâng cấp RAM hoặc bổ sung SSD NVMe ngay tại quầy Tech Lab, đồng thời được hỗ trợ cài đặt hệ điều hành sạch, driver chuẩn và các công cụ làm việc cơ bản.
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>4. Người mới chưa rành thông số có thể nhờ tư vấn theo ngành học hoặc ngân sách không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer">
+                Chỉ cần bấm nút Zalo và nhắn nhu cầu của bạn (ví dụ: học CNTT, thiết kế đồ họa, văn phòng di chuyển nhiều, ngân sách khoảng 20 triệu), đội ngũ sẽ lọc ra 2–3 mẫu tối ưu nhất.
+              </div>
+            </div>
+          </article>
+
+          <article class="faq-item reveal">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>5. Làm sao để đặt giữ máy hoặc kiểm tra tình trạng còn hàng nhanh nhất?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel">
+              <div class="faq-answer">
+                Bạn có thể bấm nút <strong>Zalo</strong> ngay trên thẻ sản phẩm hoặc gọi vào Hotline hiển thị ở phần Liên hệ để nhân viên kiểm tra kho và giữ máy trước khi bạn ghé showroom.
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         8. ĐỊA CHỈ & BẢN ĐỒ (100% THÔNG TIN MẪU)
+         ===================================================================== -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <div class="section-eyebrow">Ghé thăm cửa hàng</div>
+          <h2 class="section-title">Địa chỉ &amp; <span class="text-neon">Liên hệ nhanh</span></h2>
+          <p class="section-subtitle">
+            Toàn bộ địa chỉ, số điện thoại và liên kết Zalo bên dưới là thông tin mẫu để bạn dễ dàng thay bằng thông tin thật của cửa hàng.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <div class="contact-list">
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                    <circle cx="12" cy="10" r="3"></circle>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Địa chỉ showroom (Mẫu)</div>
+                  <div class="contact-value">Số 404, Tầng hầm B2, Chợ đêm Kabuki, Quận Watson, Night City</div>
+                  <div class="contact-note">địa chỉ chỉ mang tính minh họa:)</div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <polyline points="12 6 12 12 16 14"></polyline>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Giờ mở cửa (Mẫu)</div>
+                  <div class="contact-value">09:00 – 21:00 (Thứ 2 đến Chủ Nhật)</div>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                </div>
+                <div>
+                  <div class="contact-label">Hotline / Zalo (Mẫu)</div>
+                  <div class="hotline-row">
+                    <div class="contact-value font-mono">0886 389 058</div>
+                    <button type="button" class="btn-copy" id="copy-hotline-btn" data-copy-text="0000 000 000" aria-label="Sao chép số Hotline mẫu">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                      </svg>
+                      Sao chép
+                    </button>
+                  </div>
+                  <div class="contact-note">Email mẫu: hoangquan@newgenstore-demo.vn</div>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="width: 100%;">
+                Chat Zalo với kỹ thuật viên (Link mẫu)
+              </a>
+            </div>
+          </div>
+
+          <!-- Khung bản đồ kiến trúc mẫu (Dễ dàng thay bằng thẻ <iframe> Google Maps thật) -->
+          <div class="map-panel reveal" aria-label="Bản đồ vị trí showroom NEWGEN STORE (mẫu)">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3723.795541376317!2d105.74830747512942!3d21.040865380611674!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31345500218bd351%3A0x85e81d2e253f3583!2zVHLGsOG7nW5nIMSQ4bqhaSBo4buNYyBDw7RuZyBuZ2jhu4cgLSDEkOG6oWkgaOG7jWMgUXXhu5FjIGdpYSBIw6AgTuG7mWkgKEtp4buBdSBNYWkp!5e0!3m2!1svi!2s!4v1796979202743!5m2!1svi!2s" width="100%" height="100%" style="border:0; min-height: 360px;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <div class="map-footer-bar">
+              <span>Có chỗ đậu xe máy &amp; ô tô thuận tiện (mẫu)</span>
+              <span class="text-neon font-mono">GPS: DEMO-LOCATION</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       7. FOOTER CHUYÊN NGHIỆP
+       ======================================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#hero" class="brand-logo">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+              </svg>
+            </span>
+            <span class="brand-text">NEWGEN <span>STORE</span></span>
+          </a>
+          <p class="footer-desc">
+            Website giới thiệu cửa hàng laptop phong cách công nghệ cao, tối giản và tối ưu hiển thị đa thiết bị. Sản phẩm thuộc bộ portfolio demo.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Điều hướng</h3>
+          <ul class="footer-links">
+            <li><a href="#hero">Trang chủ</a></li>
+            <li><a href="#about">Giới thiệu</a></li>
+            <li><a href="#products">Menu sản phẩm</a></li>
+            <li><a href="#gallery">Thư viện ảnh</a></li>
+            <li><a href="#faq">Câu hỏi thường gặp</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Phân khúc mẫu</h3>
+          <ul class="footer-links">
+            <li><a href="#products" data-filter-link="beast">Laptop Siêu cấu hình</a></li>
+            <li><a href="#products" data-filter-link="gaming">Laptop Gaming</a></li>
+            <li><a href="#products" data-filter-link="office">Ultrabook Văn phòng</a></li>
+            <li><a href="#products" data-filter-link="creator">Đồ họa &amp; Lập trình</a></li>
+            <li><a href="#contact">Liên hệ tư vấn</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Thông tin mẫu</h3>
+          <ul class="footer-links">
+            <li>Hotline: 0886 389 058 </li>
+            <li>Zalo: zalo.me/0886389058</li>
+            <li>Giờ mở cửa: 09:00 – 21:00</li>
+            <li>Địa chỉ: Số 404, Tầng hầm B2, Chợ đêm Kabuki, Quận Watson, Night City</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 NEWGEN STORE — Giao diện Demo Portfolio.</span>
+        <span>Thiết kế tối giản &amp; tối ưu tốc độ trên nền tảng HTML / CSS / JS thuần.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Nút Lên đầu trang (tự hiện khi cuộn xuống) -->
+  <button type="button" class="back-to-top" id="back-to-top" aria-label="Lên đầu trang">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Nút liên hệ Zalo nổi cố định góc dưới màn hình -->
+  <a href="https://zalo.me/0886389058" target="_blank" rel="noopener noreferrer" class="zalo-float" aria-label="Liên hệ tư vấn qua Zalo (link mẫu)">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+    </svg>
+    <span>Zalo</span>
+  </a>
+
+  <!-- Thông báo Toast nhỏ khi sao chép Hotline -->
+  <div class="cyber-toast" id="cyber-toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <!-- =======================================================================
+       MODAL XEM CHI TIẾT CẤU HÌNH SẢN PHẨM
+       ======================================================================= -->
+  <div class="modal" id="product-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Đóng hộp thoại chi tiết">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       LIGHTBOX PHÓNG TO ẢNH THƯ VIỆN SHOWROOM
+       ======================================================================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Xem ảnh phóng to" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <div class="lightbox-frame">
+        <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Đóng xem ảnh">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <button type="button" class="lightbox-nav lightbox-nav--prev" id="lightbox-prev" aria-label="Ảnh trước">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </button>
+
+        <img class="lightbox-img" id="lightbox-img" src="" alt="">
+
+        <button type="button" class="lightbox-nav lightbox-nav--next" id="lightbox-next" aria-label="Ảnh tiếp theo">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="lightbox-caption-bar">
+        <span id="lightbox-caption"></span>
+        <span class="lightbox-counter" id="lightbox-counter">1 / 3</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Nạp dữ liệu sản phẩm & logic tương tác (defer để không chặn render) -->
+  <script src="./js/products.js" defer></script>
+  <script src="./js/main.js" defer></script>
+</body>
+</html>
